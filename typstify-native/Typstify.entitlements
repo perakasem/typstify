@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!--
+        Hardened runtime entitlements for Typstify.
+        The app is NOT sandboxed — it needs to spawn the typstify-server subprocess
+        and that subprocess needs to write to the Typst package cache (~/.cache/typst).
+        Both behaviors are allowed without sandbox.
+
+        If notarizing, add your Developer ID to the codesign call in package.sh.
+    -->
+
+    <!-- Allow the Typst compiler (inside typstify-server) to use LLVM's JIT machinery.
+         Typst itself is AOT-compiled Rust, but some embedded Rust crates allocate
+         executable pages (e.g. regex/aho-corasick). Remove if notarization rejects it. -->
+    <key>com.apple.security.cs.allow-unsigned-executable-memory</key>
+    <false/>
+</dict>
+</plist>

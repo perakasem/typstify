@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Crossbar -->
+  <rect x="168" y="148" width="688" height="90" fill="black"/>
+  <!-- Left thin stem (double-stroke) -->
+  <rect x="422" y="238" width="40" height="648" fill="black"/>
+  <!-- Right main stem -->
+  <rect x="492" y="238" width="110" height="648" fill="black"/>
+</svg>

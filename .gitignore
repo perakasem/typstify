@@ -1,0 +1,25 @@
+# Node
+node_modules/
+package-lock.json
+
+# Rust / Cargo
+src-tauri/target/
+
+# Xcode / Swift
+typstify-native/.build/
+typstify-native/*.xcodeproj/xcuserdata/
+typstify-native/*.xcworkspace/xcuserdata/
+typstify-native/DerivedData/
+*.xcuserstate
+*.xccheckout
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Tauri / build outputs
+src-tauri/WixTools/
+dist/
+
+# Packaging output
+build/

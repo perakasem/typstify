@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Default capabilities for typstify","local":true,"windows":["main"],"permissions":["core:default","core:window:allow-start-dragging","dialog:allow-save","dialog:allow-open","clipboard-manager:allow-write-image","clipboard-manager:allow-read-text","clipboard-manager:allow-write-text"]}}
